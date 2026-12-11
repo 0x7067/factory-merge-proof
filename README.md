@@ -1,2 +1,2 @@
 line one
-shared line: original
+shared line: from conflict-b
